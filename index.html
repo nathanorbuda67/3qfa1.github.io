@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Welcome to my simple calculator page!</h2>
+<p id="numbers"></p>
+<p id="result"></p>
+<script>
+// Step 1: Get two numbers using prompt
+let num1 = Number(prompt("Enter the first number:"));
+let num2 = Number(prompt("Enter the second number:"));
+// Step 2: Perform operations
+let sum = num1 + num2;
+let dif = num1 - num2;
+let pro = num1 * num2;
+// Step 3: Display numbers and results using document.write()
+// Display the numbers
+document.write("Numbers: ");
+document.write("<br>");
+document.write(num1);
+document.write("<br>");
+document.write(num2);
+document.write("<br>");
+// Display the sum
+document.write("Sum: ");
+document.write("<br>");
+document.write(sum);
+document.write("<br>");
+//Display the difference
+document.write("Difference: ");
+document.write("<br>");
+document.write(dif);
+document.write("<br>");
+document.write("Product: ");
+//Display the Product
+document.write("<br>");
+document.write(pro);
+document.write("<br>");
+// Step 4: Display results using innerHTML
+// Display the numbers
+document.getElementById("numbers").innerHTML =
+ "Numbers: " + num1 + " and " + num2 + "<br>";
+// Display the results
+  document.getElementById("result").innerHTML =
+    "Sum: " + sum + "<br>" +
+    "Difference: " + dif + "<br>" +
+    "Product: " + pro	 + "<br>";
+
+</script>
+</body>
+</html>
